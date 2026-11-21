@@ -1,0 +1,57 @@
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.input {
+    padding: 8px;
+    width: 200px;
+}
+
+
+.chips-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  width: 100%;
+  max-width: 500px;
+}
+
+
+.chips {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+
+  padding: 5px 12px;
+  border-radius: 999px;
+
+  background: #d1d1d1;
+  color: #111827;
+
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+/* Red remove icon */
+.chips button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  border: none;
+  background: transparent;
+
+  color: #ef4444;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
