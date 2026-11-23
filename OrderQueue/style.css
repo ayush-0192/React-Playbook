@@ -1,0 +1,46 @@
+.billing-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-section input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.input-section button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.counters-section {
+  margin-top: 20px;
+}
+
+.counters-section div {
+  padding: 12px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.customers-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.customers-section div {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
